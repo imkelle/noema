@@ -2,7 +2,9 @@
 
 A visual notebook for ideas that belong together. Write a memory, link it to another and explore the connections on a map.
 
-![NOEMA memory map with ten sample notes and a panel showing four linked memories](assets/preview.jpg)
+**[Live Demo](https://imkelle.github.io/noema/)** · No sign-in required. Changes stay in your browser. Use sample data for the demo.
+
+[![NOEMA memory map with ten sample notes and a panel showing four linked memories](assets/preview.jpg)](https://imkelle.github.io/noema/)
 
 ## Explore the map
 
